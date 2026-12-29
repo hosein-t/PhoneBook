@@ -38,11 +38,47 @@
 PhoneBook/
 │
 ├── assets/
+│
 ├── core/
+│   ├── app_resources.py
+│   ├── data_manager.py
+│   ├── taskbar_app_icon.py
+│   └── window.py
+│
 ├── models/
+│   ├── __init__.py
+│   ├── base_card.py
+│   ├── contact.py
+│   ├── group.py
+│   └── search_contact.py
+│
 ├── screenshots/
+│
 ├── ui/
+│   ├── views/
+│   │   ├── contacts_view.py
+│   │   ├── favorites_view.py
+│   │   ├── groups_view.py
+│   │   ├── login_view.py
+│   │   └── menu_view.py
+│   │
+│   ├── button_commands.py
+│   ├── menu.py
+│   └── title_bar.py
+│
 ├── utils/
+│   ├── widget_utils/
+│   │   ├── button_utils.py
+│   │   ├── entry_util.py
+│   │   ├── label_utils.py
+│   │   ├── messagebox_util.py
+│   │   ├── scrollbar_util.py
+│   │   └── tooltip_util.py
+│   │
+│   ├── json_utils.py
+│   ├── path_utils.py
+│   ├── sound_utils.py
+│   └── text_util.py
 │
 ├── .gitignore
 ├── __init__.py
